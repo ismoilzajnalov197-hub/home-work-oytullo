@@ -1,0 +1,88 @@
+* {
+  margin: 0;
+}
+.id {
+  display: flex;
+  gap: 100px;
+  font-size: 15px;
+  margin-left: 600px;
+}
+.logo {
+  width: 20px;
+  margin-left: 1300px;
+  margin-top: -15px;
+}
+.icon {
+  margin-left: 1400px;
+  width: 30px;
+  margin-top: -90px;
+}
+.foto {
+  margin-left: 1500px;
+  margin-top: -10px;
+  padding: -100px;
+}
+.text {
+  color: #555555;
+  font-size: 20px;
+  margin-left: 100px;
+}
+.cont {
+  width: 20px;
+  border-color: #402f2c;
+  width: 40px;
+  margin-left: -50px;
+}
+.input {
+  width: 326px;
+  height: 48px;
+  margin-left: 100px;
+}
+.button {
+  background-color: #402f2c;
+  color: #fff;
+  border: none;
+  margin-top: 10px;
+  width: 100px;
+  height: 56px;
+  margin-left: 100px;
+}
+.kol {
+  display: flex;
+}
+.photoho {
+  display: flex;
+  gap: 100px;
+  margin-top: 100px;
+  justify-content: center;
+}
+.pol {
+  display: flex;
+  gap: 100px;
+}
+.koi {
+  background-color: #402f2c;
+  color: #fff;
+}
+.hom {
+  display: flex;
+  gap: 100px;
+  justify-content: center;
+}
+.hamagi {
+  display: flex;
+  justify-content: center;
+  margin-top: 100px;
+}
+.kop {
+  display: flex;
+  gap: 200px;
+}
+.logo9 {
+  height: 80%;
+  margin-top: 50px;
+}
+.obshi {
+  display: flex;
+  gap: 300px;
+}
